@@ -1,0 +1,18 @@
+.projects {
+  margin-top: 44px;
+}
+
+.projects__title {
+  color: var(--accent-cyan);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 0 0 18px;
+}
+
+.projects__list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 620px;
+}

@@ -1,0 +1,63 @@
+:root {
+  --bg-page: #0e0e1a;
+  --bg-panel: #14152a;
+  --bg-card: #191a33;
+  --border-highlight: #22d3ee;
+  --accent-cyan: #22d3ee;
+  --accent-green: #22e0a0;
+  --accent-purple: #8b5cf6;
+  --accent-purple-hover: #7c4ff0;
+  --text-primary: #f4f5fb;
+  --text-secondary: #9295b3;
+  --text-muted: #6b6e8a;
+
+  --font-display: 'Poppins', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--accent-purple);
+  color: white;
+}
