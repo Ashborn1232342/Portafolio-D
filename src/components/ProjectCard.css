@@ -1,7 +1,7 @@
 .project-card {
   background: var(--bg-card);
   border-radius: 8px;
-  padding: 20px 24px;
+  overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.05);
   transition: border-color 0.15s ease, transform 0.15s ease;
 }
@@ -9,6 +9,33 @@
 .project-card:hover {
   border-color: var(--accent-cyan);
   transform: translateY(-2px);
+}
+
+.project-card__image-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: #0a0a16;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+
+.project-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+.project-card__body {
+  padding: 20px 24px 24px;
+}
+
+.project-card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .project-card__title {
@@ -19,6 +46,28 @@
   font-weight: 600;
 }
 
+.project-card__badge {
+  flex-shrink: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 3px 10px;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+
+.project-card__badge--solo {
+  background: rgba(139, 92, 246, 0.18);
+  color: #c4b1fb;
+  border: 1px solid rgba(139, 92, 246, 0.4);
+}
+
+.project-card__badge--team {
+  background: rgba(34, 224, 160, 0.14);
+  color: var(--accent-green);
+  border: 1px solid rgba(34, 224, 160, 0.4);
+}
+
 .project-card__stack {
   margin: 0 0 10px;
   color: var(--accent-green);
@@ -27,8 +76,39 @@
 }
 
 .project-card__description {
-  margin: 0;
+  margin: 0 0 10px;
   color: var(--text-secondary);
   font-size: 0.88rem;
   line-height: 1.5;
+}
+
+.project-card__contribution {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  border-top: 1px dashed rgba(255, 255, 255, 0.08);
+  padding-top: 10px;
+}
+
+.project-card__contribution strong {
+  color: var(--text-primary);
+}
+
+.project-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 12px;
+}
+
+.project-card__link {
+  display: inline-block;
+  color: var(--accent-cyan);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.project-card__link:hover {
+  text-decoration: underline;
 }
